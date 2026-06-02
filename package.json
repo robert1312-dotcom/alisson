@@ -4,7 +4,6 @@
   "description": "InnovVentas E-commerce con Chatbot IA integrado",
   "scripts": {
     "dev": "vercel dev",
-    "build": "echo 'Static site - no build needed'",
     "start": "vercel dev"
   },
   "dependencies": {},
