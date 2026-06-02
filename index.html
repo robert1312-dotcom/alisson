@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="InnovVentas — Tienda líder en productos tecnológicos con asistente virtual inteligente. Laptops, smartphones, accesorios y más con envío rápido y soporte 24/7.">
+  <meta name="keywords" content="tecnología, laptops, smartphones, e-commerce, InnovVentas, chatbot, soporte">
+  <meta name="author" content="InnovVentas">
+  <title>InnovVentas — Tecnología que Inspira</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%232d8cf0'/><text x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-weight='bold' font-size='18' font-family='sans-serif'>IV</text></svg>">
+</head>
+<body>
+
+  <!-- ======== NAVBAR ======== -->
+  <nav class="navbar" id="navbar">
+    <div class="navbar-inner">
+      <a href="#" class="logo">
+        <div class="logo-icon">IV</div>
+        InnovVentas
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="#productos">Productos</a>
+        <a href="#funcionalidades">Funcionalidades</a>
+        <a href="#faq">Preguntas Frecuentes</a>
+        <a href="#contacto">Contacto</a>
+        <a href="#" class="nav-cta" id="navChatBtn">Hablar con Asistente</a>
+      </div>
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Abrir menú">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ======== HERO ======== -->
+  <section class="hero" id="inicio">
+    <div class="hero-inner">
+      <div class="hero-content">
+        <div class="hero-badge">Asistente Virtual Disponible 24/7</div>
+        <h1>Tecnología que <span>Inspira</span> tu Futuro</h1>
+        <p>Descubre nuestra selección premium de productos tecnológicos. Nuestro asistente virtual te guía en cada paso de tu compra, resolviendo tus dudas al instante.</p>
+        <div class="hero-actions">
+          <a href="#productos" class="btn-primary">
+            Explorar Catálogo
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <button class="btn-secondary" id="heroChatBtn">
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+            Consultar Asistente
+          </button>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-card">
+          <div class="hero-card-header">
+            <div class="hero-card-avatar">
+              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+            </div>
+            <div class="hero-card-info">
+              <h4>Asistente InnovVentas</h4>
+              <span>En línea</span>
+            </div>
+          </div>
+          <div class="demo-messages">
+            <div class="demo-msg user">Hola, quisiera saber sobre la Laptop ProTech X1</div>
+            <div class="demo-msg bot">La Laptop ProTech X1 cuenta con Intel i7, 16GB RAM y 512GB SSD por $899.99. Incluye envío gratis y garantía de 1 año.</div>
+            <div class="demo-msg user">¿Tienen opciones de pago a cuotas?</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== STATS ======== -->
+  <div class="stats-bar">
+    <div class="stats-inner">
+      <div class="stat-item">
+        <div class="stat-number">10<span>K+</span></div>
+        <div class="stat-label">Clientes Satisfechos</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">98<span>%</span></div>
+        <div class="stat-label">Tasa de Satisfacción</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">24<span>/7</span></div>
+        <div class="stat-label">Soporte Disponible</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number"><span>&lt;</span>30s</div>
+        <div class="stat-label">Tiempo de Respuesta</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======== PRODUCTS ======== -->
+  <section class="section" id="productos">
+    <div class="section-header">
+      <span class="section-tag">Catálogo</span>
+      <h2>Productos Destacados</h2>
+      <p>Explora nuestra selección de tecnología de vanguardia con los mejores precios del mercado</p>
+    </div>
+    <div class="products-grid">
+
+      <div class="product-card" id="product-1">
+        <div class="product-image">
+          <span class="product-image-icon">&#128187;</span>
+          <span class="product-badge popular">Popular</span>
+        </div>
+        <div class="product-info">
+          <div class="product-category">Laptops</div>
+          <div class="product-name">Laptop ProTech X1</div>
+          <div class="product-desc">Intel i7, 16GB RAM, 512GB SSD, Pantalla 15.6" FHD</div>
+          <div class="product-footer">
+            <div class="product-price"><span class="currency">$</span>899.99</div>
+            <button class="btn-add-cart" data-product="Laptop ProTech X1">Agregar</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" id="product-2">
+        <div class="product-image">
+          <span class="product-image-icon">&#128241;</span>
+          <span class="product-badge new">Nuevo</span>
+        </div>
+        <div class="product-info">
+          <div class="product-category">Smartphones</div>
+          <div class="product-name">Galaxy Ultra S24</div>
+          <div class="product-desc">256GB, Cámara 200MP, Pantalla AMOLED 6.8"</div>
+          <div class="product-footer">
+            <div class="product-price"><span class="currency">$</span>1,199.99</div>
+            <button class="btn-add-cart" data-product="Galaxy Ultra S24">Agregar</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" id="product-3">
+        <div class="product-image">
+          <span class="product-image-icon">&#128195;</span>
+          <span class="product-badge sale">-15%</span>
+        </div>
+        <div class="product-info">
+          <div class="product-category">Tablets</div>
+          <div class="product-name">CreaPad Pro</div>
+          <div class="product-desc">Apple M2, 128GB, Pantalla 11" Liquid Retina</div>
+          <div class="product-footer">
+            <div class="product-price"><span class="currency">$</span>649.99</div>
+            <button class="btn-add-cart" data-product="CreaPad Pro">Agregar</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" id="product-4">
+        <div class="product-image">
+          <span class="product-image-icon">&#127911;</span>
+          <span class="product-badge new">Nuevo</span>
+        </div>
+        <div class="product-info">
+          <div class="product-category">Audio</div>
+          <div class="product-name">SoundMax Pro</div>
+          <div class="product-desc">Cancelación de ruido activa, 30 horas de batería</div>
+          <div class="product-footer">
+            <div class="product-price"><span class="currency">$</span>249.99</div>
+            <button class="btn-add-cart" data-product="SoundMax Pro">Agregar</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" id="product-5">
+        <div class="product-image">
+          <span class="product-image-icon">&#128424;</span>
+          <span class="product-badge popular">Popular</span>
+        </div>
+        <div class="product-info">
+          <div class="product-category">Monitores</div>
+          <div class="product-name">UltraWide 34"</div>
+          <div class="product-desc">3440x1440, 144Hz, HDR400, USB-C</div>
+          <div class="product-footer">
+            <div class="product-price"><span class="currency">$</span>599.99</div>
+            <button class="btn-add-cart" data-product="Monitor UltraWide 34">Agregar</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" id="product-6">
+        <div class="product-image">
+          <span class="product-image-icon">&#9000;</span>
+        </div>
+        <div class="product-info">
+          <div class="product-category">Periféricos</div>
+          <div class="product-name">MechForce RGB</div>
+          <div class="product-desc">Switches mecánicos, iluminación RGB, inalámbrico</div>
+          <div class="product-footer">
+            <div class="product-price"><span class="currency">$</span>129.99</div>
+            <button class="btn-add-cart" data-product="Teclado MechForce RGB">Agregar</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ======== FEATURES ======== -->
+  <section class="section features-section" id="funcionalidades">
+    <div class="section-header">
+      <span class="section-tag">Funcionalidades</span>
+      <h2>¿Por qué nuestro Asistente Virtual?</h2>
+      <p>Una solución inteligente diseñada para optimizar tu experiencia de compra</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon blue">
+          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+        </div>
+        <h3>Respuestas Inmediatas</h3>
+        <p>Resuelve dudas sobre productos, precios y disponibilidad en segundos, sin tiempos de espera.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon purple">
+          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+        </div>
+        <h3>Asistencia en Compra</h3>
+        <p>Te guía paso a paso en el proceso de compra, desde la selección hasta el pago seguro.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon green">
+          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg>
+        </div>
+        <h3>Soporte Técnico</h3>
+        <p>Resuelve problemas técnicos básicos y conecta con especialistas cuando es necesario.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon orange">
+          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+        </div>
+        <h3>Disponible 24/7</h3>
+        <p>Atención continua los 365 días del año, sin importar la hora ni tu ubicación.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon red">
+          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 00-4-4H5a4 4 0 00-4-4v2"/><circle cx="8.5" cy="7" r="4"/><path d="M20 8v6M23 11h-6"/></svg>
+        </div>
+        <h3>Personalización</h3>
+        <p>Aprende de tus preferencias para ofrecer recomendaciones cada vez más precisas.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon teal">
+          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.66 0 3-4.03 3-9s-1.34-9-3-9m0 18c-1.66 0-3-4.03-3-9s1.34-9 3-9"/></svg>
+        </div>
+        <h3>Multicanal</h3>
+        <p>Integración perfecta en web, móvil y redes sociales para una experiencia unificada.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== FAQ ======== -->
+  <section class="section" id="faq">
+    <div class="section-header">
+      <span class="section-tag">Ayuda</span>
+      <h2>Preguntas Frecuentes</h2>
+      <p>Encuentra respuestas rápidas a las consultas más comunes</p>
+    </div>
+    <div class="faq-container">
+      <div class="faq-item" id="faq-1">
+        <button class="faq-question">
+          ¿Cuáles son los métodos de pago disponibles?
+          <span class="faq-chevron">&#9660;</span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            Aceptamos tarjeta de crédito y débito (Visa, Mastercard, American Express), PayPal, transferencia bancaria, pago en cuotas (3, 6 y 12 meses sin intereses con tarjetas participantes) y pago contra entrega en zonas seleccionadas.
+          </div>
+        </div>
+      </div>
+      <div class="faq-item" id="faq-2">
+        <button class="faq-question">
+          ¿Cuánto demora el envío de mi pedido?
+          <span class="faq-chevron">&#9660;</span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            Ofrecemos envío estándar (5-7 días hábiles, gratis en compras mayores a $100), envío express (2-3 días hábiles por $9.99) y envío mismo día en Lima Metropolitana ($14.99). Todos los pedidos incluyen seguimiento en tiempo real.
+          </div>
+        </div>
+      </div>
+      <div class="faq-item" id="faq-3">
+        <button class="faq-question">
+          ¿Qué garantía tienen los productos?
+          <span class="faq-chevron">&#9660;</span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            Todos nuestros productos cuentan con garantía de 1 año. Además, ofrecemos la opción de adquirir garantía extendida por 2 años adicionales. Las devoluciones se aceptan dentro de los 30 días posteriores a la compra.
+          </div>
+        </div>
+      </div>
+      <div class="faq-item" id="faq-4">
+        <button class="faq-question">
+          ¿Cómo puedo hacer seguimiento de mi pedido?
+          <span class="faq-chevron">&#9660;</span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            Una vez confirmado tu pedido, recibirás un correo electrónico con el número de seguimiento. Puedes rastrear tu paquete en tiempo real desde nuestra página web o consultando a nuestro asistente virtual.
+          </div>
+        </div>
+      </div>
+      <div class="faq-item" id="faq-5">
+        <button class="faq-question">
+          ¿Puedo devolver un producto si no estoy satisfecho?
+          <span class="faq-chevron">&#9660;</span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            Sí, aceptamos devoluciones dentro de los 30 días posteriores a la compra. El producto debe estar en su empaque original y sin daños. El proceso de reembolso se completa en un plazo de 5-10 días hábiles.
+          </div>
+        </div>
+      </div>
+      <div class="faq-item" id="faq-6">
+        <button class="faq-question">
+          ¿Cómo contacto con soporte técnico?
+          <span class="faq-chevron">&#9660;</span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            Puedes contactarnos a través de nuestro asistente virtual (disponible 24/7), por teléfono al +51 1 234-5678 (Lun-Vie 8am-8pm), por email a soporte@innovventas.com, o visitando nuestro centro de servicio técnico en Lima.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== FOOTER ======== -->
+  <footer class="footer" id="contacto">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <h3>InnovVentas</h3>
+        <p>Líder en comercialización de productos tecnológicos. Comprometidos con ofrecer la mejor experiencia de compra con tecnología de vanguardia y soporte excepcional.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Tienda</h4>
+        <a href="#productos">Laptops</a>
+        <a href="#productos">Smartphones</a>
+        <a href="#productos">Tablets</a>
+        <a href="#productos">Accesorios</a>
+        <a href="#productos">Ofertas</a>
+      </div>
+      <div class="footer-col">
+        <h4>Soporte</h4>
+        <a href="#faq">Preguntas Frecuentes</a>
+        <a href="#">Política de Envío</a>
+        <a href="#">Devoluciones</a>
+        <a href="#">Garantía</a>
+        <a href="#">Centro de Ayuda</a>
+      </div>
+      <div class="footer-col">
+        <h4>Empresa</h4>
+        <a href="#">Sobre Nosotros</a>
+        <a href="#">Blog</a>
+        <a href="#">Carreras</a>
+        <a href="#">Contacto</a>
+        <a href="#">Términos y Condiciones</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2025 InnovVentas. Todos los derechos reservados.</span>
+      <span>soporte@innovventas.com &bull; +51 1 234-5678</span>
+    </div>
+  </footer>
+
+  <!-- ======== CHATBOT WIDGET ======== -->
+  <!-- Chat Toggle -->
+  <button class="chat-toggle" id="chatToggle" aria-label="Abrir asistente virtual">
+    <svg class="icon-chat" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+      <path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/>
+    </svg>
+    <svg class="icon-close" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+      <path d="M18 6L6 18M6 6l12 12"/>
+    </svg>
+    <span class="chat-badge" id="chatBadge">1</span>
+  </button>
+
+  <!-- Chat Window -->
+  <div class="chat-window" id="chatWindow">
+    <div class="chat-header">
+      <div class="chat-header-avatar">
+        <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+          <path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/>
+        </svg>
+      </div>
+      <div class="chat-header-info">
+        <h4>Asistente InnovVentas</h4>
+        <span><span class="status-dot"></span> En línea</span>
+      </div>
+      <button class="chat-header-close" id="chatClose" aria-label="Cerrar chat">
+        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+    </div>
+    <div class="chat-messages" id="chatMessages">
+      <!-- Los mensajes se renderizan dinámicamente -->
+    </div>
+    <div class="chat-input-area">
+      <div class="chat-input-wrapper">
+        <input type="text" class="chat-input" id="chatInput" placeholder="Escribe tu mensaje..." autocomplete="off" maxlength="500">
+        <button class="chat-send-btn" id="chatSendBtn" aria-label="Enviar mensaje">
+          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+            <path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="chat-powered">Impulsado por InnovVentas AI</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
